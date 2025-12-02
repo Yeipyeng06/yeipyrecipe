@@ -1,0 +1,42 @@
+p{
+    width: 70%;
+}
+nav{
+    background-color: gray;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 6px;
+    margin: 6px 0px;
+    position: fixed;
+    width: 100%;
+
+}
+
+.logo{
+   font-size: 24px;
+   font-weight: bold;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0px 25px;
+}
+ul li{
+    display:inline-block;
+    text-align: center;
+    
+}
+nav ul li a{
+    font-size: 18px;
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+    background-color: white;
+}
+body{
+    background-color: aliceblue;
+}
